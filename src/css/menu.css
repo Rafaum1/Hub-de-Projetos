@@ -1,0 +1,174 @@
+aside{
+    background-color: #423c61;
+    max-height: 100vh;
+    width: 40rem;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+
+    nav{
+        padding: 3rem 3rem 0 3rem;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        .content-nav{
+            h1{
+                font-size: 4rem;
+                color: #ded8f8;
+            }
+            h2{
+                font-size: 2rem;
+                color: #8777d0;
+            }
+
+            ul{
+                margin-top: 6rem;
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                gap: 1rem;
+
+                li{
+                    display: flex;
+                    list-style: none;
+                    border: 2px solid #60578a;
+                    border-radius: 1rem;
+                    overflow: hidden;
+                    transition: .2s;
+                    a{
+                        display: block;
+                        width: 100%;
+                        text-decoration: none;
+                        font-size: 2.2rem;
+                        padding: 2rem 0 2rem 2rem;
+                        color: #fff;
+                        transition: .3s;
+                    }
+                }
+                li:hover{
+                    transform: translateX(5px);
+
+                    a{
+                        background-color: #60578a9d;
+                    }
+                }
+                li.active{
+                    background-color: #60578a;
+                    transform: translateX(5px);
+                }
+                li.active:hover{
+                    background-color: #60578a9d;
+                }
+            }
+        }
+    }
+
+    .fake-login{
+        margin-bottom: 2rem;
+        .perfil-dc{
+            background-color: #acacac2b;
+            border: 1px solid #acacac4e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 1rem 0;
+            border-radius: 2rem;
+            gap: 1.5rem;
+            transition: .3s;
+            img{
+                width: 7rem;
+                height: 7rem;
+            }
+
+            .info-dc{
+                display: flex;
+                flex-direction: column;
+
+                .nick{
+                    display: flex;
+                    align-items: center;
+                    gap: 1rem;
+
+                    font-size: 2rem;
+                    color: #fff;
+
+                    .tag{
+                        background-color: #acacac2b;
+                        border: 1px solid #acacac27;
+                        padding: .4rem;
+                        border-radius: .4rem;
+                        display: flex;
+                        gap: .5rem;
+                        img{
+                            width: 1.6rem;
+                            height: 1.6rem;
+                            
+                        }
+                    }
+
+                    .squad{
+                        display: flex;
+                        img{
+                            width: 2.5rem;
+                            height: 2.5rem;
+                        }
+                    }
+                }
+
+                .desc{
+                    font-size: 1.8rem;
+                    color: #b8b8b8;
+                }
+            }
+        }
+        .perfil-dc:hover{
+            border: 1px solid #8777d0;
+        }
+    }
+}
+
+/* ================= MENU MOBILE ================= */
+
+/* ================= MOBILE MENU ================= */
+
+.menu-toggle {
+    display: none;
+    position: fixed;
+    top: 1.5rem;
+    right: 1.5rem;
+    z-index: 9999;
+    background: #8777d0;
+    border: none;
+    color: #fff;
+    font-size: 2.6rem;
+    padding: 1rem 1.4rem;
+    border-radius: .8rem;
+    cursor: pointer;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    aside {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100vh;
+        transform: translateX(-100%);
+        transition: .3s ease;
+        z-index: 9998;
+    }
+
+    aside.open {
+        transform: translateX(0);
+    }
+}
+

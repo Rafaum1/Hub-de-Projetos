@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafaum | Projetos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="src/css/global.css">
+</head>
+<body>
+    <button id="menu-toggle" class="menu-toggle">☰</button>
+
+    <aside>
+        <nav>
+            <div class="content-nav">
+                <h1>RafaumDEV</h1>
+                <h2>Hub de projetos</h2>
+                <div class="line"></div>
+                <ul>
+                    <li class="active"><a href="">Meus Projetos</a></li>
+                    <li><a href="">Enviar Feedback</a></li>
+                </ul>
+            </div>
+
+            <a href="https://rafaum.com" target="_blank" class="fake-login">
+                <div class="line"></div>
+                <div class="perfil-dc">
+                    <img src="./src/images/icone-dc.png" alt="">
+                    <div class="info-dc">
+                        <p class="nick">rafaum.<span class="tag"><img src="./src/images/tag-icon.png" alt=""> DEV</span><span class="squad"><img src="./src/images/squad-logo.png" alt=""></span></p>
+                        <p class="desc">coding...</p>
+                    </div>
+                </div>
+            </a>
+        </nav>
+        
+    </aside>
+
+    <main>
+        <div id="projects-view">
+            <div class="filters">
+            <button class="filter-btn" data-filter="todos">Todos</button>
+            <button class="filter-btn active" data-filter="destaque">Destaques</button>
+            <button class="filter-btn" data-filter="pessoal">Pessoais</button>
+            <button class="filter-btn" data-filter="academico">Acadêmicos</button>
+            <button class="filter-btn" data-filter="curso">Cursos</button>
+            <button class="filter-btn" data-filter="voluntario">Voluntários</button>
+        </div>
+
+        <section id="projects"></section>
+        </div>
+
+        <section id="feedback" class="feedback hidden">
+            <h1>Enviar Feedback</h1>
+
+            <form id="feedback-form" action="https://formsubmit.co/rafaumdev.contato@gmail.com" method="POST">
+                <div class="field">
+                    <label>Nome</label>
+                    <input type="text" name="name" required placeholder="Seu nome">
+                </div>
+
+                <div class="field">
+                    <label>Email ou WhatsApp</label>
+                    <input type="text" name="contact" required placeholder="Seu contato">
+                </div>
+
+                <div class="field">
+                    <label>Projeto</label>
+                    <select id="feedback-project" name="project">
+                        <option value="geral">Geral</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label>Mensagem</label>
+                    <textarea rows="5" required placeholder="Digite seu feedback..." name="message"></textarea>
+                </div>
+
+                <button type="submit">Enviar</button>
+
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_next" value="./obrigado.html">        
+            </form>
+        </section>
+
+        <dialog id="project-modal">
+            <button class="close-modal">✕</button>
+
+            <img id="modal-img">
+
+            <div class="modal-content">
+                <h2 id="modal-title"></h2>
+                <div id="modal-tags" class="tags"></div>
+                <p id="modal-desc"></p>
+                <div class="card-btns">
+                    <a id="modal-live" target="_blank"><i class="fa-solid fa-eye"></i> Ver projeto</a>
+                    <a id="modal-github" target="_blank"><i class="fa-solid fa-code"></i> Ver código</a>
+                </div>
+            </div>
+        </dialog>
+    </main>
+
+    <script src="./src/js/script.js"></script>
+</body>
+</html>

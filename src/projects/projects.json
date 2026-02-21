@@ -1,0 +1,255 @@
+[
+    {
+        "id": 1,
+        "title": "Garbuio Cortes",
+        "category": ["voluntario", "destaque"],
+        "description": "Landing Page desenvolvida para a divulgação de uma barbearia local.",
+        "bigDescription": "Site desenvolvido para a divulgação de uma barbearia, focando totalmente na experiência do usuário, em acessibilidade e SEO",
+        "image": "./src/images/projects/gb-cortes-preview.jfif",
+        "tags": ["HTML", "CSS", "JavaScript"],
+        "live": "https://garbuio-cortes.vercel.app/",
+        "github": ""
+    },
+
+    {
+        "id": 2,
+        "title": "Bit&Beer",
+        "category": ["academico", "destaque"],
+        "description": "CRUD de controle de sócios, desenvolvido para a matéria de LPOO.",
+        "bigDescription": "CRUD de controle de sócios, desenvolvido utilizando o C#, ASP.NET Core, EF Core e SQLite",
+        "image": "./src/images/projects/projeto_BitBeerCRUD-preview.png",
+        "tags": ["C#", "ASP.NET Core", "EF Core", "SQLite"],
+        "live": "",
+        "github": "#"
+    },
+
+    {
+        "id": 3,
+        "title": "Portfólio Profissional",
+        "category": ["pessoal", "destaque"],
+        "description": "Projeto desenvolvido como um portfólio profissional.",
+        "bigDescription": "Projeto desenvolvido como um portfólio profissional.",
+        "image": "./src/images/projects/portfolio-preview.jfif",
+        "tags": ["HTML", "CSS", "JavaScript"],
+        "live": "https://rafaum.com",
+        "github": ""
+    },
+
+    {
+        "id": 4,
+        "title": "Jogo Sustentável",
+        "category": ["academico", "destaque"],
+        "description": "Projeto desenvolvido para a Atividade Pratica Supervisionada (APS).",
+        "bigDescription": "Projeto desenvolvido para a Atividade Pratica Supervisionada (APS), utilizando Programação Orientada a Objetos (POO) em Java.",
+        "image": "./src/images/projects/projeto_jogo-sustentavel-preview.jpg",
+        "tags": ["Java"],
+        "live": "",
+        "github": "https://github.com/Rafaum1/Jogo-Sustentavel"
+    },
+
+    {
+        "id": 5,
+        "title": "X-men",
+        "category": "curso",
+        "description": "Projeto desenvolvido com o intensivão do canal do Youtube Dev em Dobro.",
+        "bigDescription": "Projeto desenvolvido com o intensivão do canal do Youtube Dev em Dobro.",
+        "image": "./src/images/projects/projeto_xmen-preview.jfif",
+        "tags": ["HTML", "CSS", "JS"],
+        "live": "https://rafaum1.github.io/Projeto__X-Men/",
+        "github": "https://github.com/Rafaum1/Projeto__X-Men"
+    },
+
+    {
+        "id": 6,
+        "title": "Treine.me",
+        "category": "curso",
+        "description": "Projeto desenvolvido com a trilha Explorer da Rocketseat.",
+        "bigDescription": "Projeto desenvolvido com a trilha Explorer da Rocketseat.",
+        "image": "./src/images/projects/projeto_treineme-preview.jfif",
+        "tags": ["HTML", "CSS"],
+        "live": "https://rafaum1.github.io/Projeto__TreineMe/",
+        "github": "https://github.com/Rafaum1/Projeto__TreineMe"
+    },
+
+    {
+        "id": 7,
+        "title": "Móveis Customizados",
+        "category": "curso",
+        "description": "Projeto desenvolvido com a trilha Explorer da Rocketseat.",
+        "bigDescription": "Projeto desenvolvido com a trilha Explorer da Rocketseat.",
+        "image": "./src/images/projects/projeto_moveis-customizaveis-preview.jfif",
+        "tags": ["HTML", "CSS"],
+        "live": "https://rafaum1.github.io/Projeto__MoveisCustomizaveis/",
+        "github": "https://github.com/Rafaum1/Projeto__MoveisCustomizaveis"
+    },
+
+    {
+        "id": 8,
+        "title": "Flutuar Viagens",
+        "category": "curso",
+        "description": "Projeto desenvolvido com a trilha Explorer da Rocketseat.",
+        "bigDescription": "Projeto desenvolvido com a trilha Explorer da Rocketseat.",
+        "image": "./src/images/projects/projeto_flutuar-viagens-preview.jfif",
+        "tags": ["HTML", "CSS"],
+        "live": "https://rafaum1.github.io/Projeto__FlutuarViagens/",
+        "github": "https://github.com/Rafaum1/Projeto__FlutuarViagens"
+    },
+
+    {
+        "id": 9,
+        "title": "JavaScript Quiz",
+        "category": "curso",
+        "description": "Projeto desenvolvido com a trilha Explorer da Rocketseat.",
+        "bigDescription": "Projeto desenvolvido com a trilha Explorer da Rocketseat.",
+        "image": "./src/images/projects/projeto_javaquiz-preview.jfif",
+        "tags": ["HTML", "CSS", "JavaScript"],
+        "live": "https://rafaum1.github.io/Projeto__QuizJS/",
+        "github": "https://github.com/Rafaum1/Projeto__QuizJS"
+    },
+
+    {
+        "id": 10,
+        "title": "Foto Blog",
+        "category": "curso",
+        "description": "Projeto desenvolvido com a trilha Explorer da Rocketseat.",
+        "bigDescription": "Projeto desenvolvido com a trilha Explorer da Rocketseat.",
+        "image": "./src/images/projects/projeto_fotoblog-preview.jfif",
+        "tags": ["HTML", "CSS"],
+        "live": "https://rafaum1.github.io/Projeto__FotoBlog/",
+        "github": "https://github.com/Rafaum1/Projeto__FotoBlog"
+    },
+
+    {
+        "id": 11,
+        "title": "DevLinks",
+        "category": "curso",
+        "description": "Projeto desenvolvido com a trilha Discover da Rocketseat.",
+        "bigDescription": "Projeto desenvolvido com a trilha Discover da Rocketseat.",
+        "image": "./src/images/projects/projeto_devlinks-preview.jfif",
+        "tags": ["HTML", "CSS", "JavaScript"],
+        "live": "https://rafaum1.github.io/Projeto__DevLinks/",
+        "github": "https://github.com/Rafaum1/Projeto__DevLinks"
+    },
+
+    {
+        "id": 12,
+        "title": "CatBlog",
+        "category": "curso",
+        "description": "Projeto desenvolvido com a trilha Explorer da Rocketseat.",
+        "bigDescription": "Projeto desenvolvido com a trilha Explorer da Rocketseat.",
+        "image": "./src/images/projects/projeto_catblog-preview.jfif",
+        "tags": ["HTML", "CSS", "JavaScript"],
+        "live": "https://rafaum1.github.io/Projeto__CatBlog/",
+        "github": "https://github.com/Rafaum1/Projeto__CatBlog"
+    },
+
+    {
+        "id": 13,
+        "title": "Poluição automobilística",
+        "category": "academico",
+        "description": "Projeto desenvolvido para a Atividade Pratica Supervisionada (APS).",
+        "bigDescription": "Projeto desenvolvido para a Atividade Pratica Supervisionada (APS) da matéria de Programação Web Responsiva (PWR), do curso Ciência da Computação na Unip.",
+        "image": "./src/images/projects/projeto_aps-poluicao-preview.jfif",
+        "tags": ["HTML", "CSS"],
+        "live": "https://rafaum1.github.io/Projeto__APS/",
+        "github": "https://github.com/Rafaum1/Projeto__APS"
+    },
+
+    {
+        "id": 14,
+        "title": "Tela de Login",
+        "category": "pessoal",
+        "description": "Projeto pessoal desenvolvido para treinar alguns conceitos de Javascript.",
+        "bigDescription": "Projeto pessoal desenvolvido para treinar alguns conceitos de Javascript.",
+        "image": "./src/images/projects/projeto_telalogin-preview.jfif",
+        "tags": ["HTML", "CSS", "JavaScript"],
+        "live": "https://rafaum1.github.io/Projeto__Tela-login/",
+        "github": "https://github.com/Rafaum1/Projeto__Tela-login"
+    },
+
+    {
+        "id": 15,
+        "title": "SPA Universe",
+        "category": "curso",
+        "description": "Projeto desenvolvido com a trilha Explorer da Rocketseat.",
+        "bigDescription": "Projeto desenvolvido com a trilha Explorer da Rocketseat, para treinar o conceito de SPA (Single Page Aplication)",
+        "image": "./src/images/projects/projeto_spa-preview.jfif",
+        "tags": ["HTML", "CSS", "JavaScript"],
+        "live": "https://spa-uiverse.vercel.app/",
+        "github": "https://github.com/Rafaum1/SPA-Uiverse"
+    },
+
+    {
+        "id": 16,
+        "title": "RafaumLinks",
+        "category": "pessoal",
+        "description": "Projeto pessoal desenvolvido com o intuito de servir como um Hub de Links.",
+        "bigDescription": "Projeto pessoal desenvolvido com o intuito de servir como um Hub de Links.",
+        "image": "./src/images/projects/projeto_rafaumlinks-preview.jfif",
+        "tags": ["HTML", "CSS", "JavaScript"],
+        "live": "https://rafaum1.github.io/Projeto__Rafaumlinks/",
+        "github": "https://github.com/Rafaum1/Projeto__Rafaumlinks"
+    },
+
+    {
+        "id": 17,
+        "title": "Calculadora de Turnover",
+        "category": ["pessoal", "destaque"],
+        "description": "Projeto pessoal desenvolvido para calcular turnover.",
+        "bigDescription": "Projeto pessoal desenvolvido para calcular turnover.",
+        "image": "./src/images/projects/projeto_turnover-preview.jfif",
+        "tags": ["HTML", "CSS", "JavaScript"],
+        "live": "https://rafaum1.github.io/Calculadora-de-Turnover/",
+        "github": "https://github.com/Rafaum1/Calculadora-de-Turnover"
+    },
+
+    {
+        "id": 18,
+        "title": "Calculadora em Java",
+        "category": ["academico", "destaque"],
+        "description": "Projeto desenvolvido para a familiarização com Java",
+        "bigDescription": "Projeto desenvolvido para a familiarização com Java, com base nas aulas da matéria de Linguagem de Programação Orientada a Objetos (LPOO).",
+        "image": "./src/images/projects/projeto_calculadora-java-preview.jpg",
+        "tags": ["Java"],
+        "live": "",
+        "github": "https://github.com/Rafaum1/Projeto-Calculadora-Java"
+    },
+
+    {
+        "id": 19,
+        "title": "CodeMap",
+        "category": "voluntario",
+        "description": "Esse projeto tem o objetivo de tornar a programação mais acessível para iniciantes.",
+        "bigDescription": "O CodeMap é uma plataforma interativa desenvolvida com HTML, CSS e JS, criada com o objetivo de tornar a programação mais acessível para iniciantes. O projeto oferece uma introdução clara sobre o que é programação, com explicações sobre as principais linguagens de programação, suas aplicações e vantagens.",
+        "image": "./src/images/projects/projeto_codemap-preview.jfif",
+        "tags": ["HTML", "CSS", "JavaScript"],
+        "live": "https://code-map-theta.vercel.app/",
+        "github": "https://github.com/Rafaum1/CodeMap"
+    },
+
+    {
+        "id": 20,
+        "title": "Travelgram",
+        "category": "curso",
+        "description": "Projeto desenvolvido com a formação Full-stack da Rocketseat.",
+        "bigDescription": "Projeto desenvolvido com a formação Full-stack da Rocketseat.",
+        "image": "./src/images/projects/projeto_travelgram-preview.jfif",
+        "tags": ["HTML", "CSS"],
+        "live": "https://rafaum1.github.io/Projeto__Travelgram/",
+        "github": "https://github.com/Rafaum1/Projeto__Travelgram"
+    },
+
+    {
+        "id": 21,
+        "title": "Portal de Notícias",
+        "category": "curso",
+        "description": "Projeto desenvolvido com a formação Full-stack da Rocketseat.",
+        "bigDescription": "Projeto desenvolvido com a formação Full-stack da Rocketseat.",
+        "image": "./src/images/projects/projeto_portal-noticias-preview.jfif",
+        "tags": ["HTML", "CSS"],
+        "live": "https://rafaum1.github.io/Projeto__Portal-de-noticias/",
+        "github": "https://github.com/Rafaum1/Projeto__Portal-de-noticias"
+    }
+]
+
+
